@@ -34,7 +34,7 @@ function Frog() {
   )
 }
 
-export async function renderOgImage({ title, label = 'tanakee blog', footer = 'tanakee.com' }) {
+export async function renderOgImage({ title, label = 'tanakee blog', footer = 'tanak.ee' }) {
   const font = await loadFont(`${title}${label}${footer}`)
 
   const svg = await satori(

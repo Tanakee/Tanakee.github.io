@@ -7,7 +7,7 @@ import { r2Images } from './src/lib/markdown-r2-images.js'
 import { zennBlocks, zennLineBreaks } from './src/lib/markdown-zenn.js'
 
 export default defineConfig({
-  site: 'https://tanakee.com',
+  site: 'https://tanak.ee',
   trailingSlash: 'ignore',
   integrations: [react(), sitemap()],
   // article images get srcset/sizes and are never wider than the 672px text column (x2 for retina)

@@ -56,7 +56,7 @@ const works = [
       '外国語学習者が、日常で出会った知らない単語やフレーズを音声・文字・画像で瞬時に記録し、効率的に復習できる多機能メモアプリ。',
     tags: ['React Native', 'Firebase', 'Azure'],
     repoUrl: 'https://github.com/Tanakee/geekcamp19-20261-ShabeLang',
-    demoUrl: 'http://tanakee.com/geekcamp19-20261-ShabeLang/',
+    demoUrl: 'https://tanak.ee/geekcamp19-20261-ShabeLang/',
   },
   {
     id: 'tori',
