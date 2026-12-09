@@ -18,7 +18,6 @@ const works = [
       'エンジニアでも非エンジニアでも、思いついたアイデアや普段の不満を投稿できるサイト。',
     tags: ['Next.js', 'TypeScript', 'Tailwind CSS', 'shadcn/ui', 'Supabase', 'Vercel'],
     repoUrl: 'https://github.com/Tanakee/geekcamp-20264-needea',
-    demoUrl: 'https://needea-lake.vercel.app',
   },
   {
     id: 'penguin',
@@ -29,6 +28,7 @@ const works = [
       '最初に拍手をした観客（ファーストペンギン）を検知してARでペンギン化し、その肯定アクションをAWSでデータ化・分析するシステム。',
     tags: ['Python', 'WebSocket', 'AWS', 'React', 'TypeScript', 'Next.js'],
     repoUrl: 'https://github.com/Tanakee/progate-20264-penguin',
+    refUrl: 'https://topaz.dev/projects/c0af1053f987d453b054',
   },
   {
     id: 'iinamitattenne',
@@ -37,6 +37,7 @@ const works = [
     summary: '議論を物理現象として可視化する、SNS風の議論プラットフォーム。',
     tags: ['Vue.js', 'Node.js', 'PHP', 'Docker'],
     repoUrl: 'https://github.com/Tanakee/hackz-20263-iinamitattenne',
+    refUrl: 'https://topaz.dev/projects/d69d15a9e4b916add1af',
   },
   {
     id: 'baton',
