@@ -1,6 +1,7 @@
 const works = [
   {
     id: 'funyaoji',
+    date: '2026-11-28',
     title: 'ふにゃおじ',
     event: '58ハッカソン',
     award: 'みやこでIT賞',
@@ -13,6 +14,7 @@ const works = [
   },
   {
     id: 'bibaicraft',
+    date: '2026-11-22',
     title: 'Bibai Craft',
     event: '美唄ハッカソン',
     summary:
@@ -22,6 +24,7 @@ const works = [
   },
   {
     id: 'sagachan',
+    date: '2026-11-15',
     title: '佐賀ちゃん',
     event: 'SAGA Smart Innovation Day',
     award: 'オーディエンス賞',
@@ -32,6 +35,7 @@ const works = [
   },
   {
     id: 'oshikaze',
+    date: '2026-11-07',
     title: '推し風',
     event: 'Progateハッカソン',
     award: 'スタディスト賞（企業賞）',
@@ -43,6 +47,7 @@ const works = [
   },
   {
     id: 'ameyoke',
+    date: '2026-08',
     title: '雨避け',
     event: 'ハックツハッカソン dipカップ2026',
     award: '玄人部門最優秀賞',
@@ -54,6 +59,7 @@ const works = [
   },
   {
     id: 'needea',
+    date: '2026-04',
     title: 'needea',
     event: '技育CAMPハッカソン',
     summary:
@@ -63,6 +69,7 @@ const works = [
   },
   {
     id: 'penguin',
+    date: '2026-04',
     title: 'ファースト肯定ペンギン',
     event: 'Progateハッカソン',
     award: 'OB賞',
@@ -74,6 +81,7 @@ const works = [
   },
   {
     id: 'iinamitattenne',
+    date: '2026-03',
     title: 'いい波立ってんね〜',
     event: 'ハックツハッカソン',
     summary: '議論を物理現象として可視化する、SNS風の議論プラットフォーム。',
@@ -83,6 +91,7 @@ const works = [
   },
   {
     id: 'baton',
+    date: '2026-02',
     title: 'batON',
     event: '技育CAMPハッカソン',
     summary:
@@ -92,6 +101,7 @@ const works = [
   },
   {
     id: 'shabelang',
+    date: '2026-01',
     title: '喋Lang（しゃべらんぐ）',
     event: '技育CAMPハッカソン',
     award: 'サポーターズ賞',
@@ -102,6 +112,7 @@ const works = [
   },
   {
     id: 'tori',
+    date: '2025-12',
     title: 'TwiDo',
     event: 'はじめてのハッカソン',
     award: '優秀賞（2位）',
@@ -112,6 +123,7 @@ const works = [
   },
   {
     id: 'futatabi',
+    date: '2026-08',
     title: 'フタタビ',
     event: 'SPAJAM',
     summary: 'GPSで近くのユーザーを検出し、その日撮った写真を自動で交換するアプリ。2人チームで開発。',
@@ -120,6 +132,7 @@ const works = [
   },
   {
     id: 'sharekeep',
+    date: '2026-06',
     title: 'ShareKeep',
     event: '58ハッカソン',
     award: 'GDGoC賞',
@@ -131,6 +144,7 @@ const works = [
   },
   {
     id: 'kasoubrain',
+    date: '2026-06',
     title: '誘う仮想脳との遭遇',
     event: 'ハックツ アロカップ2026',
     award: '特別賞（3位）',
@@ -142,6 +156,7 @@ const works = [
   },
   {
     id: 'tabipon',
+    date: '2026-07',
     title: 'たびぽん',
     event: 'Progateハッカソン',
     award: '最優秀賞（1位）',
@@ -153,6 +168,8 @@ const works = [
   },
   {
     id: 'geolog',
+    date: '2025-06',
+    endDate: '2026-01',
     title: 'Geolog',
     event: 'チャレキャラ',
     summary: '地図上の現在地に日記を設置し、近づくと他の人でも読めるアプリ。',
