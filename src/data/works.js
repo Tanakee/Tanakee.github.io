@@ -131,18 +131,6 @@ const works = [
     repoUrl: 'https://github.com/spajam-jp/spajam2026-2-14',
   },
   {
-    id: 'sharekeep',
-    date: '2026-06',
-    title: 'ShareKeep',
-    event: '58ハッカソン',
-    award: 'GDGoC賞',
-    summary:
-      '再配達を減らす目的で、不在時に近くの代理人に荷物を預かってもらうことを橋渡しするアプリ。',
-    tags: ['React Native', 'Python', 'Three.js'],
-    repoUrl: 'https://github.com/0ch1a1/58hack2026-6_TeamKouka',
-    refUrl: 'https://topaz.dev/projects/026660816091e17c20b9',
-  },
-  {
     id: 'kasoubrain',
     date: '2026-06',
     title: '誘う仮想脳との遭遇',
@@ -153,6 +141,18 @@ const works = [
     tags: ['Even G2 SDK', 'Kubernetes', 'React Native', 'Expo', 'Node.js'],
     repoUrl: 'https://github.com/IcchyHiroki/HairpinRefactor-Hakkutsu2026',
     refUrl: 'https://topaz.dev/projects/ef1f60695ff4ac55d172',
+  },
+  {
+    id: 'sharekeep',
+    date: '2026-06',
+    title: 'ShareKeep',
+    event: '58ハッカソン',
+    award: 'GDGoC賞',
+    summary:
+      '再配達を減らす目的で、不在時に近くの代理人に荷物を預かってもらうことを橋渡しするアプリ。',
+    tags: ['React Native', 'Python', 'Three.js'],
+    repoUrl: 'https://github.com/0ch1a1/58hack2026-6_TeamKouka',
+    refUrl: 'https://topaz.dev/projects/026660816091e17c20b9',
   },
   {
     id: 'tabipon',
