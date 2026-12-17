@@ -2,10 +2,11 @@
 import works from '../data/works.js'
 import WorkCard from '../components/WorkCard.astro'
 
-// newest first; works from the same month keep their order in works.js
+// oldest first, from the first hackathon on; works.js lists them newest first,
+// so works from the same month are shown in the reverse of their order there
 const sorted = works
   .map((work, index) => ({ work, index }))
-  .sort((a, b) => b.work.date.localeCompare(a.work.date) || a.index - b.index)
+  .sort((a, b) => a.work.date.localeCompare(b.work.date) || b.index - a.index)
   .map(({ work }) => work)
 
 const month = (date) => date.slice(0, 7).replace('-', '.')
@@ -31,7 +32,7 @@ let side = 0
   <div class="mx-auto mb-16 max-w-2xl text-center">
     <p class="font-display text-xs uppercase tracking-[0.3em] text-pond-muted">Works</p>
     <h2 class="mt-3 font-display text-3xl font-bold text-pond-text md:text-4xl">制作物たち</h2>
-    <p class="mt-4 text-sm text-pond-muted">新しい順に、ハッカソンで作ったものを並べています。</p>
+    <p class="mt-4 text-sm text-pond-muted">初めて出たハッカソンから順に並べています。</p>
   </div>
 
   <ol class="relative mx-auto max-w-5xl">
