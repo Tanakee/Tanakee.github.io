@@ -1,5 +1,47 @@
 const works = [
   {
+    id: 'funyaoji',
+    title: 'ふにゃおじ',
+    event: '58ハッカソン',
+    award: 'みやこでIT賞',
+    summary:
+      '4人がスマホを1台ずつ持ち、傾きでふにゃふにゃのおじさんのもも・ひざを1か所ずつ操って10mを走らせる2Dゲーム。息が合わないとおじさんは転ぶ。',
+    tags: ['TypeScript', 'Cloudflare Workers', 'Durable Objects', 'WebSocket', 'Rapier', 'Python'],
+    repoUrl: 'https://github.com/Tanakee/58hack-202611-sweater',
+    demoUrl: 'https://funyaoji.team-sweater.workers.dev/',
+    refUrl: 'https://topaz.dev/projects/65umnasgq8cuinrc',
+  },
+  {
+    id: 'bibaicraft',
+    title: 'Bibai Craft',
+    event: '美唄ハッカソン',
+    summary:
+      '美唄市を再現したMinecraftサーバーと、炭鉱の歴史を題材にした放置ゲーム「石炭クリッカー」。坑道を掘り進めて深い層へ降りながら、道具の解説で炭鉱の仕組みを知れる。',
+    tags: ['Java', 'Paper', 'Minecraft', 'Gradle'],
+    repoUrl: 'https://github.com/shitamori1272/bibai-craft',
+  },
+  {
+    id: 'sagachan',
+    title: '佐賀ちゃん',
+    event: 'SAGA Smart Innovation Day',
+    award: 'オーディエンス賞',
+    summary:
+      '佐賀を地雷系女子に擬人化し、ユーザーを佐賀に束縛するアプリ。位置情報と県境データを使い、県外に出るとアラートが出る。',
+    tags: ['React Native', 'Expo', 'TypeScript'],
+    repoUrl: 'https://github.com/Tanakee/sagaSID-202611-sagachan',
+  },
+  {
+    id: 'oshikaze',
+    title: '推し風',
+    event: 'Progateハッカソン',
+    award: 'スタディスト賞（企業賞）',
+    summary:
+      '推し曲を載せた風船を飛ばし、実際の風データに乗せて日本中へ届け続けるiOSアプリ。近くを漂う誰かの風船の曲を聴き、気に入れば回収できる。',
+    tags: ['Swift', 'SwiftUI', 'Ruby on Rails', 'WebSocket', 'PostgreSQL', 'Redis', 'Docker'],
+    repoUrl: 'https://github.com/Tanakee/progate-202610-fukyou',
+    refUrl: 'https://topaz.dev/projects/dm6oth21oa9epfk4',
+  },
+  {
     id: 'ameyoke',
     title: '雨避け',
     event: 'ハックツハッカソン dipカップ2026',
