@@ -3,7 +3,7 @@
 const internships = [
   {
     id: 'rizap',
-    company: 'RIZAPテクノロジーズ',
+    company: 'RIZAPテクノロジーズ株式会社',
     period: '2026.07',
     length: '3days',
     summary:
@@ -12,7 +12,7 @@ const internships = [
   },
   {
     id: 'nifty',
-    company: 'ニフティ',
+    company: 'ニフティ株式会社',
     period: '2026.08',
     length: '5days',
     summary:
@@ -21,7 +21,7 @@ const internships = [
   },
   {
     id: 'fuller',
-    company: 'フラー',
+    company: 'フラー株式会社',
     period: '2026.08.17 – 08.21',
     length: '5days',
     summary:
@@ -30,7 +30,7 @@ const internships = [
   },
   {
     id: 'pepabo',
-    company: 'GMOペパボ',
+    company: 'GMOペパボ株式会社',
     period: '2026.09.07 – 09.18',
     length: '2weeks',
     summary:
