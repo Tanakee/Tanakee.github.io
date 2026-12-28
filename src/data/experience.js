@@ -22,7 +22,8 @@ const internships = [
   {
     id: 'fuller',
     company: 'フラー',
-    period: '2026.08',
+    period: '2026.08.17 – 08.21',
+    length: '5days',
     summary:
       'Swift / SwiftUIで、実在するアプリのクローンを開発。開発のほかに、社長によるデザイン講座やテストの考え方の講座もあり、実装・デザイン・品質の面から多角的に学べた。',
     tags: ['Swift', 'SwiftUI'],
