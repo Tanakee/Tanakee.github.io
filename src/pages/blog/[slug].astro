@@ -48,8 +48,8 @@ if (cover && !coverEntry && !localCover) {
         }
       </header>
 
-      {coverEntry && <div class="mb-12" set:html={pictureHtml(coverEntry, { className: 'w-full rounded-3xl shadow-card', eager: true })} />}
-      {localCover && <Image src={localCover} alt="" class="mb-12 w-full rounded-3xl shadow-card" widths={[640, 960, 1344]} sizes="(min-width: 720px) 672px, 100vw" loading="eager" />}
+      {coverEntry && <div class="mb-12" set:html={pictureHtml(coverEntry, { className: 'w-full rounded-lg', eager: true })} />}
+      {localCover && <Image src={localCover} alt="" class="mb-12 w-full rounded-lg" widths={[640, 960, 1344]} sizes="(min-width: 720px) 672px, 100vw" loading="eager" />}
 
       <div class="prose-pond prose max-w-none">
         <Content />

@@ -11,9 +11,6 @@
   --color-pond-muted: #6b7a70;
   --color-pond-line: #e7e3d8;
 
-  --shadow-soft: 0 20px 45px -20px rgba(47, 107, 58, 0.25);
-  --shadow-card: 0 12px 30px -12px rgba(35, 50, 41, 0.12);
-
   --font-display: 'M PLUS Rounded 1c', sans-serif;
   --font-body: 'Nunito', sans-serif;
 }
@@ -146,18 +143,12 @@ body {
   translate: 0 var(--reveal-y, 24px);
   transition:
     opacity var(--reveal-duration, 0.5s) ease-out,
-    translate var(--reveal-duration, 0.5s) ease-out,
-    transform 0.4s cubic-bezier(0.22, 1, 0.36, 1),
-    box-shadow 0.3s;
+    translate var(--reveal-duration, 0.5s) ease-out;
 }
 
 .js [data-reveal].is-revealed {
   opacity: 1;
   translate: 0 0;
-}
-
-[data-tilt] {
-  transition: transform 0.4s cubic-bezier(0.22, 1, 0.36, 1), box-shadow 0.3s;
 }
 
 .hero-intro {

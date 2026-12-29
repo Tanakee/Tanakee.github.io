@@ -18,9 +18,8 @@ const { work } = Astro.props
 
 <div
   data-reveal="0.3"
-  data-tilt
   style="--reveal-y: 24px; --reveal-duration: 0.5s"
-  class="rounded-3xl border border-pond-line bg-pond-surface p-7 shadow-card transition-shadow duration-300 hover:shadow-soft"
+  class="rounded-lg border border-pond-line bg-pond-surface p-7"
 >
   <p class="font-display text-[11px] tracking-wider text-pond-muted">{work.event}</p>
 
@@ -31,7 +30,7 @@ const { work } = Astro.props
   <div class="mt-4 flex flex-wrap content-start gap-2">
     {
       work.tags.map((tag) => (
-        <span class="rounded-full bg-pond-bg px-3 py-1 text-xs font-semibold text-pond-greenDark">{tag}</span>
+        <span class="rounded-sm bg-pond-bg px-2 py-0.5 text-xs font-semibold text-pond-greenDark">{tag}</span>
       ))
     }
   </div>
@@ -42,7 +41,3 @@ const { work } = Astro.props
     {work.refUrl && <a href={work.refUrl} target="_blank" rel="noreferrer" class="text-link">Topa'z</a>}
   </div>
 </div>
-
-<script>
-  import '../scripts/tilt.js'
-</script>
