@@ -11,7 +11,7 @@ import Contact from '../sections/Contact.astro'
 
 <BaseLayout>
   <div class="relative">
-    <Frog3D client:only="react" className="pointer-events-none fixed inset-0 z-40 h-screen w-screen" />
+    <Frog3D client:only="react" className="pointer-events-none absolute inset-0 z-40 overflow-clip" />
     <Nav />
     <Hero />
     <About />

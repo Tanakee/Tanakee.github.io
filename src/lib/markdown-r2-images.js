@@ -14,7 +14,7 @@ export const r2Images = defineMdastPlugin({
   image(node, ctx) {
     if (!ctx.fileURL || !isLocalRaster(node.url)) return
     const postDir = dirname(fileURLToPath(ctx.fileURL))
-    if (!postDir.includes('/content/blog/')) return
+    if (!postDir.replaceAll('\\', '/').includes('/content/blog/')) return
     const slug = basename(postDir)
 
     const entry = findImage(slug, node.url)
